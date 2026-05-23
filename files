@@ -1,0 +1,9 @@
+# Local config / secrets - DO NOT COMMIT
+*.local
+secrets.txt
+.env
+
+# Windows / PowerShell artifacts
+*.log
+Thumbs.db
+desktop.ini
